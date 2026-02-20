@@ -1,0 +1,51 @@
+inherited ProvidersCadastro: TProvidersCadastro
+  Height = 197
+  Width = 309
+  object qryPesquisa: TFDQuery
+    CachedUpdates = True
+    FetchOptions.AssignedValues = [evMode]
+    FetchOptions.Mode = fmAll
+    Left = 38
+    Top = 29
+  end
+  object qryRecordCount: TFDQuery
+    CachedUpdates = True
+    FetchOptions.AssignedValues = [evMode]
+    FetchOptions.Mode = fmAll
+    Left = 101
+    Top = 29
+  end
+  object qryCadastro: TFDQuery
+    CachedUpdates = True
+    FetchOptions.AssignedValues = [evMode]
+    FetchOptions.Mode = fmAll
+    SQL.Strings = (
+      'SELECT'
+      '   id,'
+      '   voluntario_nome,'
+      '   voluntario_data_cadastro,'
+      '   voluntario_data_nascimento,'
+      '   voluntario_data_batismo,'
+      '   voluntario_celular,'
+      '   voluntario_status,'
+      '   voluntario_excluido,'
+      '   voluntario_cep,'
+      '   voluntario_endereco,'
+      '   voluntario_bairro,'
+      '   voluntario_cidade,'
+      '   voluntario_estado,'
+      '   voluntario_numero,'
+      '   voluntario_complemento'
+      'FROM'
+      '   easy_voluntario')
+    Left = 35
+    Top = 101
+  end
+  object qryAux: TFDQuery
+    CachedUpdates = True
+    FetchOptions.AssignedValues = [evMode]
+    FetchOptions.Mode = fmAll
+    Left = 83
+    Top = 101
+  end
+end

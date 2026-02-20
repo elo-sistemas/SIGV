@@ -1,0 +1,48 @@
+﻿<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+    <PropertyGroup>
+        <ProjectGuid>{A81DDA3C-C1DB-4784-9B2D-087E03A37F12}</ProjectGuid>
+    </PropertyGroup>
+    <ItemGroup>
+        <Projects Include="project_server\src\projeto\easy_server_SIGV.dproj">
+            <Dependencies/>
+        </Projects>
+        <Projects Include="project_client\src\projeto\easy_client_SIGV.dproj">
+            <Dependencies/>
+        </Projects>
+    </ItemGroup>
+    <ProjectExtensions>
+        <Borland.Personality>Default.Personality.12</Borland.Personality>
+        <Borland.ProjectType/>
+        <BorlandProject>
+            <Default.Personality/>
+        </BorlandProject>
+    </ProjectExtensions>
+    <Target Name="easy_server_SIGV">
+        <MSBuild Projects="project_server\src\projeto\easy_server_SIGV.dproj"/>
+    </Target>
+    <Target Name="easy_server_SIGV:Clean">
+        <MSBuild Projects="project_server\src\projeto\easy_server_SIGV.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="easy_server_SIGV:Make">
+        <MSBuild Projects="project_server\src\projeto\easy_server_SIGV.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="easy_client_SIGV">
+        <MSBuild Projects="project_client\src\projeto\easy_client_SIGV.dproj"/>
+    </Target>
+    <Target Name="easy_client_SIGV:Clean">
+        <MSBuild Projects="project_client\src\projeto\easy_client_SIGV.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="easy_client_SIGV:Make">
+        <MSBuild Projects="project_client\src\projeto\easy_client_SIGV.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="Build">
+        <CallTarget Targets="easy_server_SIGV;easy_client_SIGV"/>
+    </Target>
+    <Target Name="Clean">
+        <CallTarget Targets="easy_server_SIGV:Clean;easy_client_SIGV:Clean"/>
+    </Target>
+    <Target Name="Make">
+        <CallTarget Targets="easy_server_SIGV:Make;easy_client_SIGV:Make"/>
+    </Target>
+    <Import Project="$(BDS)\Bin\CodeGear.Group.Targets" Condition="Exists('$(BDS)\Bin\CodeGear.Group.Targets')"/>
+</Project>

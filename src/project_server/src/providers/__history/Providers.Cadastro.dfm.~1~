@@ -1,0 +1,42 @@
+inherited ProvidersCadastro: TProvidersCadastro
+  Height = 188
+  Width = 330
+  PixelsPerInch = 120
+  inherited FDPhysPgDriverLink1: TFDPhysPgDriverLink
+    Left = 96
+  end
+  inherited FDConnection: TFDConnection
+    Left = 40
+  end
+  object qryPesquisa: TFDQuery
+    CachedUpdates = True
+    FetchOptions.AssignedValues = [evMode]
+    FetchOptions.Mode = fmAll
+    Left = 48
+    Top = 116
+  end
+  object qryRecordCount: TFDQuery
+    CachedUpdates = True
+    Connection = FDConnection
+    FetchOptions.AssignedValues = [evMode]
+    FetchOptions.Mode = fmAll
+    Left = 126
+    Top = 116
+  end
+  object qryCadastro: TFDQuery
+    CachedUpdates = True
+    Connection = FDConnection
+    FetchOptions.AssignedValues = [evMode]
+    FetchOptions.Mode = fmAll
+    Left = 204
+    Top = 116
+  end
+  object qryAux: TFDQuery
+    CachedUpdates = True
+    Connection = FDConnection
+    FetchOptions.AssignedValues = [evMode]
+    FetchOptions.Mode = fmAll
+    Left = 264
+    Top = 116
+  end
+end

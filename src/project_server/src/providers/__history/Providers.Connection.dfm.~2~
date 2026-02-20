@@ -1,0 +1,20 @@
+object ProvidersConnection: TProvidersConnection
+  OnCreate = DataModuleCreate
+  Height = 163
+  Width = 267
+  object FDPhysPgDriverLink1: TFDPhysPgDriverLink
+    VendorHome = 'C:\elo\easy_Project\bin'
+    Left = 160
+    Top = 40
+  end
+  object FDConnection: TFDConnection
+    Params.Strings = (
+      'Server='
+      'Port='
+      'DriverID=PG')
+    FetchOptions.AssignedValues = [evMode, evRowsetSize]
+    LoginPrompt = False
+    Left = 64
+    Top = 40
+  end
+end

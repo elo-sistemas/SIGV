@@ -1,0 +1,24 @@
+unit easy.model.conexao.interfaces;
+
+interface
+
+uses
+  Data.DB,
+  System.JSON,
+  FireDAC.Comp.Client;
+
+type
+  iConexao = interface
+     ['{817611CE-13CD-4792-B94D-99F49B22683E}']
+     function Connection: TCustomConnection;
+
+  end;
+  iCarregarConfig = interface
+     ['{8700651D-A357-4F80-A7B6-D2942BA9DEE9}']
+     function CarregarConfig(Connection: TFDConnection): iCarregarConfig;
+
+  end;
+
+implementation
+
+end.

@@ -1,0 +1,37 @@
+unit easy.sigv.frame.padrao.cadastro;
+
+interface
+
+uses
+  System.SysUtils, System.Types, System.UITypes, System.Classes, System.Variants, 
+  FMX.Types, FMX.Graphics, FMX.Controls, FMX.Forms, FMX.Dialogs, FMX.StdCtrls,
+  FMX.Edit, FMX.Controls.Presentation, FMX.Objects;
+
+type
+  TFramePadraoCadastro = class(TFrame)
+    recTopo: TRectangle;
+    imgLogoTopo: TImage;
+    Label2: TLabel;
+    Label1: TLabel;
+    Label3: TLabel;
+    LineControle: TLine;
+    lblDados: TLabel;
+    lblDados_I: TLabel;
+    recDados: TRectangle;
+    recDados_I: TRectangle;
+    recPadrao: TRectangle;
+    recNovo: TRectangle;
+    imgNovo: TImage;
+    recGravar: TRectangle;
+    imgGravar: TImage;
+  private
+    { Private declarations }
+  public
+    { Public declarations }
+  end;
+
+implementation
+
+{$R *.fmx}
+
+end.

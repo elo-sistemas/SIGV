@@ -1,0 +1,29 @@
+unit easy.dm.sigv.voluntarios;
+
+interface
+
+uses
+  System.SysUtils, System.Classes, Providers.Cadastro, FireDAC.Stan.Intf,
+  FireDAC.Stan.Option, FireDAC.Stan.Param, FireDAC.Stan.Error, FireDAC.DatS,
+  FireDAC.Phys.Intf, FireDAC.DApt.Intf, FireDAC.Stan.Async, FireDAC.DApt,
+  Data.DB, FireDAC.Comp.DataSet, FireDAC.Comp.Client,
+  easy.sigv.interfaces.voluntarios, easy.sigv.model.voluntarios;
+
+type
+  TEasyDMSigvVoluntarios = class(TProvidersCadastro, IVoluntarios<TVoluntarios>)
+  private
+    { Private declarations }
+  public
+    { Public declarations }
+  end;
+
+var
+  EasyDMSigvVoluntarios: TEasyDMSigvVoluntarios;
+
+implementation
+
+{%CLASSGROUP 'Vcl.Controls.TControl'}
+
+{$R *.dfm}
+
+end.

@@ -1,0 +1,90 @@
+inherited SevicesBaseCadastro: TSevicesBaseCadastro
+  object mtCadastro: TFDMemTable
+    FetchOptions.AssignedValues = [evMode]
+    FetchOptions.Mode = fmAll
+    ResourceOptions.AssignedValues = [rvSilentMode]
+    ResourceOptions.SilentMode = True
+    UpdateOptions.AssignedValues = [uvCheckRequired, uvAutoCommitUpdates]
+    UpdateOptions.CheckRequired = False
+    UpdateOptions.AutoCommitUpdates = True
+    Left = 144
+    Top = 56
+    object mtCadastroid: TLargeintField
+      FieldName = 'id'
+      Origin = 'id'
+      ProviderFlags = [pfInUpdate, pfInWhere, pfInKey]
+    end
+    object mtCadastrorazao_social: TWideStringField
+      FieldName = 'razao_social'
+      Origin = 'razao_social'
+      Size = 100
+    end
+    object mtCadastronome_fantasia: TWideStringField
+      FieldName = 'nome_fantasia'
+      Origin = 'nome_fantasia'
+      Size = 100
+    end
+    object mtCadastrocpf_cnpj: TWideStringField
+      FieldName = 'cpf_cnpj'
+      Origin = 'cpf_cnpj'
+      Size = 14
+    end
+    object mtCadastrotelefone: TWideStringField
+      FieldName = 'telefone'
+      Origin = 'telefone'
+      Size = 10
+    end
+    object mtCadastrocelular: TWideStringField
+      FieldName = 'celular'
+      Origin = 'celular'
+      Size = 11
+    end
+    object mtCadastroflag_tipo_pessoa: TIntegerField
+      FieldName = 'flag_tipo_pessoa'
+      Origin = 'flag_tipo_pessoa'
+    end
+    object mtCadastrostatus: TSmallintField
+      FieldName = 'status'
+      Origin = 'status'
+    end
+  end
+  object mtPesquisa: TFDMemTable
+    FetchOptions.AssignedValues = [evMode]
+    FetchOptions.Mode = fmAll
+    ResourceOptions.AssignedValues = [rvSilentMode]
+    ResourceOptions.SilentMode = True
+    UpdateOptions.AssignedValues = [uvCheckRequired, uvAutoCommitUpdates]
+    UpdateOptions.CheckRequired = False
+    UpdateOptions.AutoCommitUpdates = True
+    Left = 56
+    Top = 56
+    object mtPesquisaid: TLargeintField
+      FieldName = 'id'
+    end
+    object mtPesquisarazao_social: TWideStringField
+      FieldName = 'razao_social'
+      Size = 100
+    end
+    object mtPesquisanome_fantasia: TWideStringField
+      FieldName = 'nome_fantasia'
+      Size = 100
+    end
+    object mtPesquisacpf_cnpj: TWideStringField
+      FieldName = 'cpf_cnpj'
+      Size = 14
+    end
+    object mtPesquisatelefone: TWideStringField
+      FieldName = 'telefone'
+      Size = 10
+    end
+    object mtPesquisacelular: TWideStringField
+      FieldName = 'celular'
+      Size = 11
+    end
+    object mtPesquisastatus: TWideMemoField
+      FieldName = 'status'
+      ReadOnly = True
+      BlobType = ftWideMemo
+    end
+  end
+end

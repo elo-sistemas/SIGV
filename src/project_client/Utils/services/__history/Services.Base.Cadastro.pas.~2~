@@ -1,0 +1,45 @@
+unit Services.Base.Cadastro;
+
+interface
+
+uses
+  System.SysUtils, System.Classes, Services.Base, FireDAC.Stan.Intf,
+  FireDAC.Stan.Option, FireDAC.Stan.Param, FireDAC.Stan.Error, FireDAC.DatS,
+  FireDAC.Phys.Intf, FireDAC.DApt.Intf, Data.DB, FireDAC.Comp.DataSet,
+  FireDAC.Comp.Client;
+
+type
+  TSevicesBaseCadastro = class(TServiceBase)
+    mtCadastro: TFDMemTable;
+    mtPesquisa: TFDMemTable;
+    mtPesquisaid: TLargeintField;
+    mtPesquisarazao_social: TWideStringField;
+    mtPesquisanome_fantasia: TWideStringField;
+    mtPesquisacpf_cnpj: TWideStringField;
+    mtPesquisatelefone: TWideStringField;
+    mtPesquisacelular: TWideStringField;
+    mtPesquisastatus: TWideMemoField;
+    mtCadastroid: TLargeintField;
+    mtCadastrorazao_social: TWideStringField;
+    mtCadastronome_fantasia: TWideStringField;
+    mtCadastrocpf_cnpj: TWideStringField;
+    mtCadastrotelefone: TWideStringField;
+    mtCadastrocelular: TWideStringField;
+    mtCadastroflag_tipo_pessoa: TIntegerField;
+    mtCadastrostatus: TSmallintField;
+  private
+    { Private declarations }
+  public
+    { Public declarations }
+  end;
+
+var
+  SevicesBaseCadastro: TSevicesBaseCadastro;
+
+implementation
+
+{%CLASSGROUP 'FMX.Controls.TControl'}
+
+{$R *.dfm}
+
+end.

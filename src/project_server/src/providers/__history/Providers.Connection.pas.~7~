@@ -1,0 +1,48 @@
+
+unit Providers.Connection;
+
+interface
+
+uses
+  System.SysUtils, System.Classes, FireDAC.Stan.Intf, FireDAC.Stan.Option,
+  FireDAC.Stan.Error, FireDAC.UI.Intf, FireDAC.Phys.Intf, FireDAC.Stan.Def,
+  FireDAC.Stan.Pool, FireDAC.Stan.Async, FireDAC.Phys, FireDAC.Phys.MSSQL,
+  FireDAC.Phys.MSSQLDef, FireDAC.ConsoleUI.Wait, Data.DB, FireDAC.Comp.Client,
+  FireDAC.Phys.FB, FireDAC.Phys.FBDef, FireDAC.Phys.IBBase, FireDAC.Phys.PG,
+  FireDAC.Phys.PGDef, FireDAC.VCLUI.Wait, eaasy.model.conexao,
+  easy.model.conexao.interfaces;
+
+type
+  TProvidersConnection = class(TDataModule)
+    procedure DataModuleCreate(Sender: TObject);
+  private
+    { Private declarations }
+     FConexao: iConexao;
+  public
+    { Public declarations }
+     function Connection: TFDConnection;
+  end;
+
+var
+  ProvidersConnection: TProvidersConnection;
+
+implementation
+
+
+{%CLASSGROUP 'System.Classes.TPersistent'}
+
+{$R *.dfm}
+
+function TProvidersConnection.Connection: TFDConnection;
+begin
+   Result := FConexao.Connection;
+
+end;
+
+procedure TProvidersConnection.DataModuleCreate(Sender: TObject);
+begin
+   FConexao := TModelConexao.New;
+
+end;
+
+end.

@@ -1,0 +1,108 @@
+unit eaasy.model.conexao;
+
+interface
+
+uses
+   easy.model.conexao.interfaces, FireDAC.Stan.Intf, FireDAC.Stan.Option,
+   FireDAC.Stan.Error, FireDAC.UI.Intf, FireDAC.Phys.Intf, FireDAC.Stan.Def,
+   FireDAC.Stan.Pool, FireDAC.Stan.Async, FireDAC.Phys, FireDAC.VCLUI.Wait,
+   Data.DB, FireDAC.Comp.Client, FireDAC.Phys.PG, System.SysUtils, System.IniFiles;
+
+type
+   TModelConexao = class(TInterfacedObject, iConexao)
+     private
+       FConnection: TFDConnection;
+       procedure CarregarConfig;
+
+      public
+         constructor Create;
+         destructor Destroy; override;
+
+         Class function New: iConexao;
+         function Connection: TFDConnection;
+
+      end;
+
+implementation
+
+{ TModelConexao }
+
+procedure TModelConexao.CarregarConfig;
+var
+   LIni: TIniFile;
+   LArqIni: string;
+   LDef: IFDStanConnectionDef;
+
+begin
+   FDManager.Active := True;
+
+   LArqIni := ExtractFilePath(ParamStr(0)) + 'conexao.ini';
+
+   if not FileExists(LArqIni) then
+      raise Exception.Create('Arquivo não encontrado: ' + LArqIni);
+
+   LIni := TIniFile.Create(LArqIni);
+   try
+      if FDManager.ConnectionDefs.FindConnectionDef('PG_Pooled') = nil then
+      begin
+         LDef := FDManager.ConnectionDefs.AddConnectionDef;
+         LDef.Name := 'PG_Pooled';
+         LDef.Params.Values['DriverID'] := 'PG';
+         LDef.Params.Values['Database'] := LIni.ReadString('banco', 'Database', '');
+         LDef.Params.Values['User_Name'] := LIni.ReadString('banco', 'User_Name', '');
+         LDef.Params.Values['Password'] := LIni.ReadString('banco', 'Password', '');
+         LDef.Params.Values['Server'] := LIni.ReadString('banco', 'Server', '');
+         LDef.Params.Values['Port'] := LIni.ReadString('banco', 'Port', '');
+         LDef.Params.Values['Pooled'] := 'True';
+
+      end;
+
+    FConnection.ConnectionDefName := 'PG_Pooled';
+    FConnection.LoginPrompt := False;
+    FConnection.Connected := True;
+
+   finally
+      LIni.Free;
+
+   end;
+
+end;
+
+function TModelConexao.Connection: TFDConnection;
+begin
+   Result := FConnection;
+
+end;
+
+constructor TModelConexao.create;
+var
+   LConn: TFDConnection;
+   {$IFDEF MSWINDOWS}
+   FDPhysPgDriverLink: TFDPhysPgDriverLink;
+   {$ENDIF}
+
+begin
+   {$IFDEF MSWINDOWS}
+   FDPhysPgDriverLink := TFDPhysPgDriverLink.Create(nil);
+   FDPhysPgDriverLink.VendorLib := ExtractFileDir(GetCurrentDir)+'\bin\lib\libpq.dll';
+   {$ENDIF}
+
+   FConnection := TFDConnection.Create(nil);
+   CarregarConfig;
+end;
+
+destructor TModelConexao.Destroy;
+begin
+   FConnection.Free;
+
+   inherited;
+end;
+
+class function TModelConexao.New: iConexao;
+begin
+   Result := Self.Create;
+
+end;
+
+end.
+

@@ -1,0 +1,77 @@
+unit easy.dm.sigv.voluntarios;
+
+interface
+
+uses
+  System.SysUtils, System.Classes, Providers.Cadastro, FireDAC.Stan.Intf,
+  FireDAC.Stan.Option, FireDAC.Stan.Param, FireDAC.Stan.Error, FireDAC.DatS,
+  FireDAC.Phys.Intf, FireDAC.DApt.Intf, FireDAC.Stan.Async, FireDAC.DApt,
+  Data.DB, FireDAC.Comp.DataSet, FireDAC.Comp.Client,
+  easy.sigv.interfaces.voluntarios, easy.sigv.model.voluntarios, System.JSON,
+  System.Generics.Collections;
+
+type
+  TEasyDMSigvVoluntarios = class(TProvidersCadastro, IVoluntarios<TVoluntarios>)
+  private
+    { Private declarations }
+  public
+    { Public declarations }
+      function fnc_Insert(const AEntidade: TVoluntarios): TJSONObject;
+      function ListAll(const AParams: TDictionary<string, string>): TFDQuery;
+      function fnc_ListBy(const AValue: string): TJSONArray;
+      function fnc_Update(const AEntidade: TVoluntarios): TJSONObject;
+      function fnc_GetById(Const AIdEmpresa: integer): TFDQuery;
+
+      function fnc_GetVoluntarios: IVoluntarios<TVoluntarios>;
+
+  end;
+
+var
+  EasyDMSigvVoluntarios: TEasyDMSigvVoluntarios;
+
+implementation
+
+{%CLASSGROUP 'Vcl.Controls.TControl'}
+
+{$R *.dfm}
+
+{ TEasyDMSigvVoluntarios }
+
+
+{ TEasyDMSigvVoluntarios }
+
+function TEasyDMSigvVoluntarios.fnc_GetById(
+  const AIdEmpresa: integer): TFDQuery;
+begin
+
+end;
+
+function TEasyDMSigvVoluntarios.fnc_GetVoluntarios: IVoluntarios<TVoluntarios>;
+begin
+
+end;
+
+function TEasyDMSigvVoluntarios.fnc_Insert(
+  const AEntidade: TVoluntarios): TJSONObject;
+begin
+
+end;
+
+function TEasyDMSigvVoluntarios.fnc_ListBy(const AValue: string): TJSONArray;
+begin
+
+end;
+
+function TEasyDMSigvVoluntarios.fnc_Update(
+  const AEntidade: TVoluntarios): TJSONObject;
+begin
+
+end;
+
+function TEasyDMSigvVoluntarios.ListAll(
+  const AParams: TDictionary<string, string>): TFDQuery;
+begin
+
+end;
+
+end.

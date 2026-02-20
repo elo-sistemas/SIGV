@@ -1,0 +1,5 @@
+object ProvidersConnection: TProvidersConnection
+  OnCreate = DataModuleCreate
+  Height = 163
+  Width = 267
+end

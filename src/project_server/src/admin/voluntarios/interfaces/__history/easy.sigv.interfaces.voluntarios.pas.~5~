@@ -1,0 +1,25 @@
+unit easy.sigv.interfaces.voluntarios;
+
+interface
+
+uses
+  System.JSON,
+  FireDAC.Comp.Client,
+  System.Generics.Collections;
+
+type
+   IVoluntarios = interface
+      ['{969F6BDD-02B1-45DE-8181-CE7A72CCA163}']
+       function Append(const AJson: TJSONObject): boolean;
+       function Update(const AJson: TJSONObject): boolean;
+       function Delete: boolean;
+       function ListAll(const AParams: TDictionary<string, string>): TFDQuery;
+       function GetById(const AId: string): TFDQuery;
+       function GetRecordCount: Int64;
+
+      function fnc_GetVoluntarios: IVoluntarios;
+   end;
+
+implementation
+
+end.

@@ -1,0 +1,43 @@
+unit Services.Base.Cadastro;
+
+interface
+
+uses
+  System.SysUtils, System.Classes, Services.Base, FireDAC.Stan.Intf,
+  FireDAC.Stan.Option, FireDAC.Stan.Param, FireDAC.Stan.Error, FireDAC.DatS,
+  FireDAC.Phys.Intf, FireDAC.DApt.Intf, Data.DB, FireDAC.Comp.DataSet,
+  FireDAC.Comp.Client;
+
+type
+  TSevicesBaseCadastro = class(TServiceBase)
+    mtCadastro: TFDMemTable;
+    mtPesquisa: TFDMemTable;
+    procedure DataModuleCreate(Sender: TObject);
+  private
+    { Private declarations }
+  public
+    { Public declarations }
+  end;
+
+var
+  SevicesBaseCadastro: TSevicesBaseCadastro;
+
+implementation
+
+uses
+  DataSet.Serialize.Config;
+
+{%CLASSGROUP 'FMX.Controls.TControl'}
+
+{$R *.dfm}
+
+procedure TSevicesBaseCadastro.DataModuleCreate(Sender: TObject);
+begin
+  inherited;
+   TDataSetSerializeConfig.GetInstance.CaseNameDefinition             := cndLower;
+   TDataSetSerializeConfig.GetInstance.Import.DecimalSeparator        := '.';
+   TDataSetSerializeConfig.GetInstance.Export.ExportNullAsEmptyString := True;
+
+end;
+
+end.

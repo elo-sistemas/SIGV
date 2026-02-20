@@ -1,0 +1,70 @@
+unit service.base;
+
+interface
+
+uses
+  System.SysUtils, System.Classes, RESTRequest4D, System.Math, Providers.Session;
+
+type
+  TServiceBase = class
+
+  constructor Create;
+  destructor Destroy; override;
+
+   private
+     {private declarations}
+    FRequest: IRequest;
+    FOffSet: Integer;
+    FRecordCount: integer;
+
+   public
+     {public declarations}
+      property Request: IRequest read FRequest write FRequest;
+      property OffSet: Integer read FOffSet write FOffSet;
+      property RecordCount: integer read FRecordCount write FRecordCount;
+
+      function GetPaginas: Integer;
+      function GetPaginaCorrente: Integer;
+      function Session: TSession;
+  end;
+
+
+implementation
+
+{ TServiceBase }
+
+constructor TServiceBase.Create;
+begin
+   FRequest := TRequest.New;
+
+end;
+
+destructor TServiceBase.Destroy;
+begin
+   FRequest := nil;
+
+  inherited;
+end;
+
+function TServiceBase.GetPaginaCorrente: Integer;
+begin
+   Result := Ceil((FOffSet + 6) / 6);
+
+end;
+
+function TServiceBase.GetPaginas: Integer;
+begin
+//   if (7 = 0) then
+   //   Result := 1
+ //  else
+      Result := Ceil(7 / 6);
+
+end;
+
+function TServiceBase.Session: TSession;
+begin
+   Result := TSession.GetInstance;
+
+end;
+
+end.

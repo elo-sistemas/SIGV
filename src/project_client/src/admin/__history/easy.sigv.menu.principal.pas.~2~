@@ -1,0 +1,39 @@
+unit easy.sigv.menu.principal;
+
+interface
+
+uses
+  System.SysUtils, System.Types, System.UITypes, System.Classes, System.Variants,
+  FMX.Types, FMX.Controls, FMX.Forms, FMX.Graphics, FMX.Dialogs, FMX.Objects,
+  FMX.Controls.Presentation, FMX.StdCtrls, FMX.Layouts;
+
+type
+  TeasySigvMenuPrincipal = class(TForm)
+    recTopo: TRectangle;
+    Label1: TLabel;
+    Label2: TLabel;
+    recLeft: TRectangle;
+    imgLogo: TImage;
+    Label3: TLabel;
+    LayoutSair: TLayout;
+    imgSair: TImage;
+    procedure imgSairClick(Sender: TObject);
+  private
+    { Private declarations }
+  public
+    { Public declarations }
+  end;
+
+var
+  easySigvMenuPrincipal: TeasySigvMenuPrincipal;
+
+implementation
+
+{$R *.fmx}
+
+procedure TeasySigvMenuPrincipal.imgSairClick(Sender: TObject);
+begin
+   Application.Terminate;
+end;
+
+end.

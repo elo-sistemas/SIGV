@@ -1,0 +1,512 @@
+inherited easySigvCadastroVoluntarios: TeasySigvCadastroVoluntarios
+  inherited recTopo: TRectangle
+    inherited imgLogoTopo: TImage
+      MultiResBitmap.Height = 1024
+      MultiResBitmap.Width = 1024
+    end
+    inherited Label2: TLabel
+      Text = 'Volunt'#225'rios'
+    end
+  end
+  inherited TabControl: TTabControl
+    TabIndex = 1
+    Sizes = (
+      1476s
+      688s
+      1476s
+      688s)
+    inherited TabItemDados: TTabItem
+      IsSelected = False
+      ExplicitSize.cx = 8.000000000000000000
+      ExplicitSize.cy = 8.000000000000000000
+      object Label4: TLabel
+        StyledSettings = [Family, Style, FontColor]
+        Position.X = 96.000000000000000000
+        Position.Y = 25.000000000000000000
+        Size.Width = 81.000000000000000000
+        Size.Height = 30.000000000000000000
+        Size.PlatformDefault = False
+        TextSettings.Font.Size = 20.000000000000000000
+        TextSettings.HorzAlign = Trailing
+        Text = 'C'#243'digo:'
+        TabOrder = 15
+      end
+      object edtid_voluntario: TEdit
+        Touch.InteractiveGestures = [LongTap, DoubleTap]
+        TabOrder = 0
+        ReadOnly = True
+        TextSettings.Font.Size = 20.000000000000000000
+        Position.X = 181.000000000000000000
+        Position.Y = 19.000000000000000000
+        Size.Width = 100.000000000000000000
+        Size.Height = 40.000000000000000000
+        Size.PlatformDefault = False
+        StyledSettings = [Family, Style, FontColor]
+      end
+      object edtvoluntario_nome: TEdit
+        Touch.InteractiveGestures = [LongTap, DoubleTap]
+        TabOrder = 4
+        TextSettings.Font.Size = 20.000000000000000000
+        Position.X = 181.000000000000000000
+        Position.Y = 195.000000000000000000
+        Size.Width = 350.000000000000000000
+        Size.Height = 40.000000000000000000
+        Size.PlatformDefault = False
+        TextPrompt = 'Nome do volunt'#225'rio'
+        StyledSettings = [Family, Style, FontColor]
+      end
+      object Label5: TLabel
+        StyledSettings = [Family, Style, FontColor]
+        Position.X = 96.000000000000000000
+        Position.Y = 197.000000000000000000
+        Size.Width = 81.000000000000000000
+        Size.Height = 30.000000000000000000
+        Size.PlatformDefault = False
+        TextSettings.Font.Size = 20.000000000000000000
+        TextSettings.HorzAlign = Trailing
+        Text = 'Nome:'
+        TabOrder = 14
+      end
+      object edtvoluntario_email: TEdit
+        Touch.InteractiveGestures = [LongTap, DoubleTap]
+        TabOrder = 5
+        TextSettings.Font.Size = 20.000000000000000000
+        Position.X = 181.000000000000000000
+        Position.Y = 239.000000000000000000
+        Size.Width = 350.000000000000000000
+        Size.Height = 40.000000000000000000
+        Size.PlatformDefault = False
+        TextPrompt = 'E-mail'
+        StyledSettings = [Family, Style, FontColor]
+        CharCase = ecLowerCase
+      end
+      object Label6: TLabel
+        StyledSettings = [Family, Style, FontColor]
+        Position.X = 52.000000000000000000
+        Position.Y = 242.000000000000000000
+        Size.Width = 125.000000000000000000
+        Size.Height = 30.000000000000000000
+        Size.PlatformDefault = False
+        TextSettings.Font.Size = 20.000000000000000000
+        TextSettings.HorzAlign = Trailing
+        Text = 'E-mail:'
+        TabOrder = 10
+      end
+      object edtvoluntario_data_cadastro: TDateEdit
+        Date = 46071.000000000000000000
+        Position.X = 181.000000000000000000
+        Position.Y = 63.000000000000000000
+        Size.Width = 135.000000000000000000
+        Size.Height = 40.000000000000000000
+        Size.PlatformDefault = False
+        StyledSettings = [Family, Style, FontColor]
+        TabOrder = 16
+        TextSettings.Font.Size = 20.000000000000000000
+      end
+      object Label7: TLabel
+        StyledSettings = [Family, Style, FontColor]
+        Position.X = 36.000000000000000000
+        Position.Y = 67.000000000000000000
+        Size.Width = 141.000000000000000000
+        Size.Height = 30.000000000000000000
+        Size.PlatformDefault = False
+        TextSettings.Font.Size = 20.000000000000000000
+        TextSettings.HorzAlign = Trailing
+        Text = 'Data cadastro:'
+        TabOrder = 13
+      end
+      object Label8: TLabel
+        StyledSettings = [Family, Style, FontColor]
+        Position.X = 12.000000000000000000
+        Position.Y = 111.000000000000000000
+        Size.Width = 165.000000000000000000
+        Size.Height = 30.000000000000000000
+        Size.PlatformDefault = False
+        TextSettings.Font.Size = 20.000000000000000000
+        TextSettings.HorzAlign = Trailing
+        Text = 'Data nascimento:'
+        TabOrder = 12
+      end
+      object edtvoluntario_data_nascimento: TDateEdit
+        Date = 46071.000000000000000000
+        Position.X = 181.000000000000000000
+        Position.Y = 107.000000000000000000
+        Size.Width = 135.000000000000000000
+        Size.Height = 40.000000000000000000
+        Size.PlatformDefault = False
+        StyledSettings = [Family, Style, FontColor]
+        TabOrder = 2
+        TextSettings.Font.Size = 20.000000000000000000
+      end
+      object Label9: TLabel
+        StyledSettings = [Family, Style, FontColor]
+        Position.X = 12.000000000000000000
+        Position.Y = 154.000000000000000000
+        Size.Width = 165.000000000000000000
+        Size.Height = 30.000000000000000000
+        Size.PlatformDefault = False
+        TextSettings.Font.Size = 20.000000000000000000
+        TextSettings.HorzAlign = Trailing
+        Text = 'Data batismo:'
+        TabOrder = 11
+      end
+      object edtvoluntario_data_batismo: TDateEdit
+        Date = 46071.000000000000000000
+        Position.X = 181.000000000000000000
+        Position.Y = 151.000000000000000000
+        Size.Width = 135.000000000000000000
+        Size.Height = 40.000000000000000000
+        Size.PlatformDefault = False
+        StyledSettings = [Family, Style, FontColor]
+        TabOrder = 3
+        TextSettings.Font.Size = 20.000000000000000000
+      end
+      object Switch_voluntario_status: TSwitch
+        IsChecked = True
+        Position.X = 418.000000000000000000
+        Position.Y = 23.000000000000000000
+        Size.Width = 80.000000000000000000
+        Size.Height = 35.000000000000000000
+        Size.PlatformDefault = False
+        TabOrder = 17
+      end
+      object lblStatus: TLabel
+        StyledSettings = [Family, Style, FontColor]
+        Position.X = 289.000000000000000000
+        Position.Y = 24.000000000000000000
+        Size.Width = 125.000000000000000000
+        Size.Height = 30.000000000000000000
+        Size.PlatformDefault = False
+        TextSettings.Font.Size = 20.000000000000000000
+        TextSettings.HorzAlign = Trailing
+        Text = 'Ativo:'
+        TabOrder = 1
+      end
+      object Label17: TLabel
+        StyledSettings = [Family, Style, FontColor]
+        Position.X = 52.000000000000000000
+        Position.Y = 287.000000000000000000
+        Size.Width = 125.000000000000000000
+        Size.Height = 30.000000000000000000
+        Size.PlatformDefault = False
+        TextSettings.Font.Size = 20.000000000000000000
+        TextSettings.HorzAlign = Trailing
+        Text = 'N'#186' membro:'
+        TabOrder = 8
+      end
+      object edtvoluntario_numero_membro: TEdit
+        Touch.InteractiveGestures = [LongTap, DoubleTap]
+        TabOrder = 7
+        TextSettings.Font.Size = 20.000000000000000000
+        Position.X = 181.000000000000000000
+        Position.Y = 283.000000000000000000
+        Size.Width = 170.000000000000000000
+        Size.Height = 40.000000000000000000
+        Size.PlatformDefault = False
+        TextPrompt = 'N'#186' membro'
+        StyledSettings = [Family, Style, FontColor]
+      end
+      object Label18: TLabel
+        StyledSettings = [Family, Style, FontColor]
+        Position.X = 81.000000000000000000
+        Position.Y = 329.000000000000000000
+        Size.Width = 96.000000000000000000
+        Size.Height = 30.000000000000000000
+        Size.PlatformDefault = False
+        TextSettings.Font.Size = 20.000000000000000000
+        TextSettings.HorzAlign = Trailing
+        Text = 'N'#170' celular:'
+        TabOrder = 6
+      end
+      object edtvoluntario_celular: TEdit
+        Touch.InteractiveGestures = [LongTap, DoubleTap]
+        TabOrder = 9
+        TextSettings.Font.Size = 20.000000000000000000
+        Position.X = 181.000000000000000000
+        Position.Y = 328.000000000000000000
+        Size.Width = 170.000000000000000000
+        Size.Height = 40.000000000000000000
+        Size.PlatformDefault = False
+        TextPrompt = 'Celular'
+        StyledSettings = [Family, Style, FontColor]
+      end
+    end
+    inherited TabItemDados_I: TTabItem
+      IsSelected = True
+      ExplicitSize.cx = 8.000000000000000000
+      ExplicitSize.cy = 8.000000000000000000
+      object Label10: TLabel
+        StyledSettings = [Family, Style, FontColor]
+        Position.X = 74.000000000000000000
+        Position.Y = 40.000000000000000000
+        Size.Width = 81.000000000000000000
+        Size.Height = 30.000000000000000000
+        Size.PlatformDefault = False
+        TextSettings.Font.Size = 20.000000000000000000
+        TextSettings.HorzAlign = Trailing
+        Text = 'CEP:'
+        TabOrder = 12
+      end
+      object edtvoluntario_cep: TEdit
+        Touch.InteractiveGestures = [LongTap, DoubleTap]
+        TabOrder = 0
+        TextSettings.Font.Size = 20.000000000000000000
+        Position.X = 161.000000000000000000
+        Position.Y = 34.000000000000000000
+        Size.Width = 200.000000000000000000
+        Size.Height = 40.000000000000000000
+        Size.PlatformDefault = False
+        TextPrompt = 'N'#250'mero do cep'
+        StyledSettings = [Family, Style, FontColor]
+        object imgPesquisar: TImage
+          MultiResBitmap.Height = 24
+          MultiResBitmap.Width = 24
+          MultiResBitmap = <
+            item
+              Width = 24
+              Height = 24
+              PNG = {
+                89504E470D0A1A0A0000000D4948445200000018000000180806000000E0773D
+                F80000000473424954080808087C086488000001ED494441544889ED93B16B53
+                5114C67FE7E545D2C1C15545D36A6A15D4A116529B54D1DD41C7827DA08B0AAD
+                20D6BFA0888A42155D44490BBAB8B8B94989A9A2501507A16D3406EDE4240A55
+                F2723F87B8D8A4491ED145FCA60BE77CE7C777EF3DF05F2D646B157A8683DD31
+                38233160A61D922D809E575D6CAA347777A123402A333A26CF2E192456D704DF
+                719C2B1672B7DA017875C38783713C9B42124EE355E8AD787455A117380B9879
+                DC4C6546C72227480E067D7E9C572662216E5FE9C9CC9BD5866D99D17E337B01
+                FAE1CCF6BECFE796DA4E10F7396D909031D96838C0BBC2F4BCA16B66D6E549A7
+                5A25F8FD8A8C3440D5790F9B9942F4A0D66F83D1006817807CD7F4977C8BADBC
+                ADB5B3271240B008E03BB7B399697D25D10760E84B2400E23580393BDAD464B1
+                63BF8EB3D100A61B880AC64477F678C3F83D0782018C090027AEB602D42D5A2A
+                1B9CC7B82C6945D805C2F0917DDEF0D16DFCBAC5D0114F7611232EB85FCCE746
+                2203A0B6C91857305BD7A82E786C7008F820AF922DCEDEFBB416A06E9301960A
+                D3D75DD5F54BDC96340F0A259CC44BA193C57CEEB04419489AF3F3DB0F8E6C8E
+                94A01D75EF3FB1D5F7C339B04D12652F74438BCF6696FF18A05D48478076200D
+                DF208A4A4FEF94C3D01F022D9BC9AF58DCEF74664325D34132990E927F65F8BF
+                AD9F55D9CC998EFBB4C20000000049454E44AE426082}
+              FileName = 'D:\easySIGV\images\magnify-custom.png'
+            end>
+          Align = Right
+          Cursor = crHandPoint
+          Margins.Top = 5.000000000000000000
+          Margins.Bottom = 5.000000000000000000
+          Position.X = 170.000000000000000000
+          Position.Y = 5.000000000000000000
+          Size.Width = 30.000000000000000000
+          Size.Height = 30.000000000000000000
+          Size.PlatformDefault = False
+          OnClick = imgPesquisarClick
+        end
+      end
+      object Label11: TLabel
+        StyledSettings = [Family, Style, FontColor]
+        Position.X = 58.000000000000000000
+        Position.Y = 84.000000000000000000
+        Size.Width = 97.000000000000000000
+        Size.Height = 30.000000000000000000
+        Size.PlatformDefault = False
+        TextSettings.Font.Size = 20.000000000000000000
+        TextSettings.HorzAlign = Trailing
+        Text = 'Endere'#231'o:'
+        TabOrder = 7
+      end
+      object edtvoluntario_endereco: TEdit
+        Touch.InteractiveGestures = [LongTap, DoubleTap]
+        TabOrder = 1
+        TextSettings.Font.Size = 20.000000000000000000
+        Position.X = 159.000000000000000000
+        Position.Y = 78.000000000000000000
+        Size.Width = 350.000000000000000000
+        Size.Height = 40.000000000000000000
+        Size.PlatformDefault = False
+        TextPrompt = 'Endere'#231'o'
+        StyledSettings = [Family, Style, FontColor]
+      end
+      object edtvoluntario_bairro: TEdit
+        Touch.InteractiveGestures = [LongTap, DoubleTap]
+        TabOrder = 2
+        TextSettings.Font.Size = 20.000000000000000000
+        Position.X = 159.000000000000000000
+        Position.Y = 123.000000000000000000
+        Size.Width = 350.000000000000000000
+        Size.Height = 40.000000000000000000
+        Size.PlatformDefault = False
+        TextPrompt = 'Bairro'
+        StyledSettings = [Family, Style, FontColor]
+      end
+      object Label12: TLabel
+        StyledSettings = [Family, Style, FontColor]
+        Position.X = 54.000000000000000000
+        Position.Y = 131.000000000000000000
+        Size.Width = 97.000000000000000000
+        Size.Height = 30.000000000000000000
+        Size.PlatformDefault = False
+        TextSettings.Font.Size = 20.000000000000000000
+        TextSettings.HorzAlign = Trailing
+        Text = 'Bairro:'
+        TabOrder = 11
+      end
+      object edtvoluntario_numero: TEdit
+        Touch.InteractiveGestures = [LongTap, DoubleTap]
+        TabOrder = 14
+        TextSettings.Font.Size = 20.000000000000000000
+        Position.X = 566.000000000000000000
+        Position.Y = 125.000000000000000000
+        Size.Width = 100.000000000000000000
+        Size.Height = 40.000000000000000000
+        Size.PlatformDefault = False
+        TextPrompt = 'N'#250'mero'
+        StyledSettings = [Family, Style, FontColor]
+      end
+      object Label13: TLabel
+        StyledSettings = [Family, Style, FontColor]
+        Position.X = 517.000000000000000000
+        Position.Y = 130.000000000000000000
+        Size.Width = 41.000000000000000000
+        Size.Height = 30.000000000000000000
+        Size.PlatformDefault = False
+        TextSettings.Font.Size = 20.000000000000000000
+        TextSettings.HorzAlign = Trailing
+        Text = 'N'#186':'
+        TabOrder = 5
+      end
+      object Label14: TLabel
+        StyledSettings = [Family, Style, FontColor]
+        Position.X = 58.000000000000000000
+        Position.Y = 172.000000000000000000
+        Size.Width = 97.000000000000000000
+        Size.Height = 30.000000000000000000
+        Size.PlatformDefault = False
+        TextSettings.Font.Size = 20.000000000000000000
+        TextSettings.HorzAlign = Trailing
+        Text = 'Cidade:'
+        TabOrder = 10
+      end
+      object edtvoluntario_cidade: TEdit
+        Touch.InteractiveGestures = [LongTap, DoubleTap]
+        TabOrder = 3
+        TextSettings.Font.Size = 20.000000000000000000
+        Position.X = 159.000000000000000000
+        Position.Y = 167.000000000000000000
+        Size.Width = 350.000000000000000000
+        Size.Height = 40.000000000000000000
+        Size.PlatformDefault = False
+        TextPrompt = 'Cidade'
+        StyledSettings = [Family, Style, FontColor]
+      end
+      object Label15: TLabel
+        StyledSettings = [Family, Style, FontColor]
+        Position.X = 58.000000000000000000
+        Position.Y = 217.000000000000000000
+        Size.Width = 97.000000000000000000
+        Size.Height = 30.000000000000000000
+        Size.PlatformDefault = False
+        TextSettings.Font.Size = 20.000000000000000000
+        TextSettings.HorzAlign = Trailing
+        Text = 'Estado:'
+        TabOrder = 9
+      end
+      object edtvoluntario_estado: TEdit
+        Touch.InteractiveGestures = [LongTap, DoubleTap]
+        TabOrder = 4
+        TextSettings.Font.Size = 20.000000000000000000
+        Position.X = 159.000000000000000000
+        Position.Y = 211.000000000000000000
+        Size.Width = 80.000000000000000000
+        Size.Height = 40.000000000000000000
+        Size.PlatformDefault = False
+        TextPrompt = 'UF'
+        StyledSettings = [Family, Style, FontColor]
+      end
+      object Label16: TLabel
+        StyledSettings = [Family, Style, FontColor]
+        Position.X = 2.000000000000000000
+        Position.Y = 259.000000000000000000
+        Size.Width = 153.000000000000000000
+        Size.Height = 30.000000000000000000
+        Size.PlatformDefault = False
+        TextSettings.Font.Size = 20.000000000000000000
+        TextSettings.HorzAlign = Trailing
+        Text = 'Complemento:'
+        TabOrder = 8
+      end
+      object edtvoluntario_complemento: TEdit
+        Touch.InteractiveGestures = [LongTap, DoubleTap]
+        TabOrder = 6
+        TextSettings.Font.Size = 20.000000000000000000
+        Position.X = 159.000000000000000000
+        Position.Y = 255.000000000000000000
+        Size.Width = 200.000000000000000000
+        Size.Height = 40.000000000000000000
+        Size.PlatformDefault = False
+        TextPrompt = 'Complemento'
+        StyledSettings = [Family, Style, FontColor]
+      end
+    end
+  end
+  inherited LineControle: TLine
+    Position.X = 44.807144165039060000
+    Position.Y = 722.160034179687500000
+    Size.Width = 1168.939331054688000000
+    Size.Height = 44.880004882812500000
+    inherited lblDados: TLabel
+      Position.X = 79.000000000000000000
+      Position.Y = -31.000000000000000000
+    end
+    inherited lblDados_I: TLabel
+      Position.X = 214.000000000000000000
+      Position.Y = -31.000000000000000000
+      Size.Width = 119.000000000000000000
+      Text = 'Endere'#231'o:'
+    end
+    inherited recDados: TRectangle
+      Position.Y = 12.000000000000000000
+    end
+    inherited recDados_I: TRectangle
+      Position.Y = 12.000000000000000000
+    end
+    inherited recSair: TRectangle
+      Position.X = 1060.000000000000000000
+      Position.Y = 12.000000000000000000
+      inherited imgSair: TImage
+        MultiResBitmap.Height = 36
+        MultiResBitmap.Width = 36
+        OnClick = imgSairClick
+      end
+    end
+  end
+  inherited LayoutPosicao: TLayout
+    Position.X = 1125.000000000000000000
+    Position.Y = 465.000000000000000000
+    Size.Width = 208.000000000000000000
+    Size.Height = 261.000000000000000000
+    inherited recNovo: TRectangle [0]
+      Position.X = 37.000000000000000000
+      Position.Y = 143.000000000000000000
+      inherited imgNovo: TImage
+        MultiResBitmap.Height = 64
+        MultiResBitmap.Width = 64
+      end
+    end
+    inherited recGravar: TRectangle [1]
+      Position.X = 89.000000000000000000
+      Position.Y = 52.000000000000000000
+      OnClick = recGravarClick
+      inherited imgGravar: TImage
+        MultiResBitmap.Height = 64
+        MultiResBitmap.Width = 64
+      end
+    end
+  end
+  object memTablePadrao: TFDMemTable
+    FetchOptions.AssignedValues = [evMode]
+    FetchOptions.Mode = fmAll
+    ResourceOptions.AssignedValues = [rvSilentMode]
+    ResourceOptions.SilentMode = True
+    UpdateOptions.AssignedValues = [uvCheckRequired, uvAutoCommitUpdates]
+    UpdateOptions.CheckRequired = False
+    UpdateOptions.AutoCommitUpdates = True
+    Left = 856
+    Top = 480
+  end
+end
