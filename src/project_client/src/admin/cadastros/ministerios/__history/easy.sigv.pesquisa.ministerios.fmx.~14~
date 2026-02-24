@@ -1,0 +1,319 @@
+inherited easySigvPesquisaMinisterios: TeasySigvPesquisaMinisterios
+  Size.Width = 1476.000000000000000000
+  Size.Height = 816.000000000000000000
+  inherited recTopo: TRectangle
+    Size.Width = 1476.000000000000000000
+    inherited imgLogoTopo: TImage
+      MultiResBitmap.Height = 1024
+      MultiResBitmap.Width = 1024
+    end
+    inherited Label2: TLabel
+      Text = 'Minist'#233'rios'
+    end
+    inherited recPesquisar: TRectangle
+      Position.X = 906.685424804687500000
+      Position.Y = 37.000000000000000000
+      Size.Width = 553.501098632812500000
+      Size.Height = 58.000000000000000000
+      XRadius = 20.000000000000000000
+      YRadius = 20.000000000000000000
+      inherited edtPesquisar: TEdit
+        Size.Width = 553.501098632812500000
+        Size.Height = 58.000000000000000000
+        TextPrompt = 'Pesquisar pelo ID ou nome do minist'#233'rio'
+        inherited imgPesquisar: TImage
+          MultiResBitmap.Height = 24
+          MultiResBitmap.Width = 24
+          Position.X = 482.501098632812500000
+          Size.Height = 38.000000000000000000
+          OnClick = imgPesquisarClick
+        end
+      end
+    end
+  end
+  inherited recBottom: TRectangle
+    Position.Y = 733.000000000000000000
+    Size.Width = 1476.000000000000000000
+    Size.Height = 83.000000000000000000
+    inherited lblNovoRegistro: TLabel
+      HitTest = True
+      Size.Width = 230.000000000000000000
+      OnClick = lblNovoRegistroClick
+    end
+    inherited lytNavegar: TLayout
+      Position.X = 1063.000000000000000000
+      Size.Height = 83.000000000000000000
+      inherited RecFooter: TRectangle
+        inherited lblFirst: TLabel
+          HitTest = True
+          OnClick = lblFirstClick
+        end
+        inherited lblLast: TLabel
+          HitTest = True
+          OnClick = lblLastClick
+        end
+        inherited lblPaginas: TLabel
+          Size.Height = 22.000000000000000000
+        end
+      end
+    end
+    inherited imgSair: TImage
+      MultiResBitmap.Height = 36
+      MultiResBitmap.Width = 36
+      Margins.Right = 10.000000000000000000
+      Size.Height = 63.000000000000000000
+    end
+  end
+  inherited recPrincipal: TRectangle
+    Size.Width = 1476.000000000000000000
+    Size.Height = 605.000000000000000000
+    object lstResultado: TListView
+      ItemAppearanceClassName = 'TDynamicAppearance'
+      ItemEditAppearanceClassName = 'TDynamicAppearance'
+      HeaderAppearanceClassName = 'TListHeaderObjects'
+      FooterAppearanceClassName = 'TListHeaderObjects'
+      Align = Client
+      Size.Width = 1476.000000000000000000
+      Size.Height = 605.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 0
+      ItemAppearance.ItemHeight = 100
+      ItemAppearanceObjects.ItemObjects.ObjectsCollection = <
+        item
+          AppearanceObjectName = 'imgAlterar'
+          AppearanceClassName = 'TImageObjectAppearance'
+          Appearance.Width = 25.000000000000000000
+          Appearance.Height = 25.000000000000000000
+          Appearance.PlaceOffset.X = 872.000000000000000000
+          Appearance.PlaceOffset.Y = 48.000000000000000000
+        end
+        item
+          AppearanceObjectName = 'imgExcluir'
+          AppearanceClassName = 'TImageObjectAppearance'
+          Appearance.Width = 25.000000000000000000
+          Appearance.Height = 25.000000000000000000
+          Appearance.PlaceOffset.X = 901.000000000000000000
+          Appearance.PlaceOffset.Y = 48.000000000000000000
+        end
+        item
+          AppearanceObjectName = 'txtNome'
+          AppearanceClassName = 'TTextObjectAppearance'
+          Appearance.Font.Size = 16.000000000000000000
+          Appearance.Font.StyleExt = {00070000000000000004000000}
+          Appearance.TextAlign = Leading
+          Appearance.TextColor = xFF1F2D3D
+          Appearance.Width = 400.000000000000000000
+          Appearance.Height = 30.000000000000000000
+          Appearance.PlaceOffset.X = 12.000000000000000000
+          Appearance.PlaceOffset.Y = 8.000000000000000000
+        end
+        item
+          AppearanceObjectName = 'txtID'
+          AppearanceClassName = 'TTextObjectAppearance'
+          Appearance.Font.Size = 13.000000000000000000
+          Appearance.TextAlign = Leading
+          Appearance.TextColor = xFF6B7280
+          Appearance.Width = 100.000000000000000000
+          Appearance.Height = 25.000000000000000000
+          Appearance.PlaceOffset.X = 39.000000000000000000
+          Appearance.PlaceOffset.Y = 48.000000000000000000
+        end
+        item
+          AppearanceObjectName = 'txtCelular'
+          AppearanceClassName = 'TTextObjectAppearance'
+          Appearance.Font.Size = 13.000000000000000000
+          Appearance.TextAlign = Leading
+          Appearance.TextColor = xFF6B7280
+          Appearance.Width = 150.000000000000000000
+          Appearance.Height = 25.000000000000000000
+          Appearance.PlaceOffset.X = 470.000000000000000000
+          Appearance.PlaceOffset.Y = 48.000000000000000000
+        end
+        item
+          AppearanceObjectName = 'txtLider'
+          AppearanceClassName = 'TTextObjectAppearance'
+          Appearance.Font.Size = 13.000000000000000000
+          Appearance.TextAlign = Leading
+          Appearance.TextColor = xFF6B7280
+          Appearance.Width = 257.000000000000000000
+          Appearance.Height = 25.000000000000000000
+          Appearance.PlaceOffset.X = 177.000000000000000000
+          Appearance.PlaceOffset.Y = 48.000000000000000000
+        end
+        item
+          AppearanceObjectName = 'txtStatus'
+          AppearanceClassName = 'TTextObjectAppearance'
+          Appearance.Font.Size = 13.000000000000000000
+          Appearance.TextAlign = Leading
+          Appearance.TextColor = xFF6B7280
+          Appearance.Width = 231.000000000000000000
+          Appearance.Height = 25.000000000000000000
+          Appearance.PlaceOffset.X = 626.000000000000000000
+          Appearance.PlaceOffset.Y = 48.000000000000000000
+        end
+        item
+          AppearanceObjectName = 'imgCelular'
+          AppearanceClassName = 'TImageObjectAppearance'
+          Appearance.Width = 20.000000000000000000
+          Appearance.Height = 20.000000000000000000
+          Appearance.PlaceOffset.X = 442.000000000000000000
+          Appearance.PlaceOffset.Y = 50.000000000000000000
+        end
+        item
+          AppearanceObjectName = 'imgLider'
+          AppearanceClassName = 'TImageObjectAppearance'
+          Appearance.Width = 20.000000000000000000
+          Appearance.Height = 20.000000000000000000
+          Appearance.PlaceOffset.X = 150.000000000000000000
+          Appearance.PlaceOffset.Y = 50.000000000000000000
+        end>
+      ItemAppearanceObjects.ItemEditObjects.ObjectsCollection = <
+        item
+          AppearanceObjectName = 'Text1'
+          AppearanceClassName = 'TTextObjectAppearance'
+        end>
+      CanSwipeDelete = False
+      OnItemClickEx = lstResultadoItemClickEx
+      ShowSelection = False
+      object imgAlterar: TImage
+        MultiResBitmap.Height = 24
+        MultiResBitmap.Width = 24
+        MultiResBitmap = <
+          item
+            Width = 24
+            Height = 24
+            PNG = {
+              89504E470D0A1A0A0000000D4948445200000018000000180806000000E0773D
+              F80000000473424954080808087C0864880000029E494441544889ED944F4814
+              7114C7BF6F46D75C8234BBD89F4DB7294FA2A944A08E164250170B3C747077B2
+              B042360285F010055D0AED10854505EDA456641894A74EB2B3784A500341762C
+              140D22DA8D44ADD59DD76134D7D95DC7852E41DFE3EFF7BE9FF79D793F1EF0AF
+              8B365B2849BE2CCA9F7BC0E065C7B78596F1F1BEE85F6BE0AE6C7409A2384040
+              310030F330C4E57A7DB077C6CE2BD8C2AB3C7582288EADC2018088CAC9C81829
+              AC51AAEDFCE2067724C9CA35023D264276926B27813DB97B4B172253A3432921
+              495397376F139DBF5E81A8CE2EE18AFA7F7C8F79BE8C75CFDB3670CB4AB1C03C
+              4044AE4DC24D312638C627F4217532FE78DD0CA42AA549647E9F36DC8C5A0491
+              AE588FD7352082C1449C361C00182F746DFE62625F8B0AAB9A4A448ABD49E72B
+              98F989AEA9670124844B3AE4825A2527D3402F80E39BC03F0C05D40B0020C9DE
+              0E309CBAB6E003FA624092677AA0F6F48EC9C19E70786AE4799EAB3406C291D4
+              6CDC0D696A0B00EC93CFEC21461711D56C7739F2C3D3236F812443E698635692
+              BD9D408310D2FC37187C8C9923896CBE1DD2FC970040AA562E0B30DA886235CC
+              F8CAC087D5BA8C781381192022A055929D658B3F3D0D7A407D57705829CB7070
+              3F810E02001BB8A907D57633B9B795804ED32D6446395A341D7C1659635AE4AE
+              6CAC1044E13581763378860DD44F06D56149F26561E75C1719FC391454AFAEC0
+              DB045047927970CA0600B0EB90272F7B8BF09280A3608E32D3393DE8EF8EAFB1
+              C299F148D7FCE76179494977D1DCECE86278AABE27D715C92622990827735C25
+              C1C8F4E827F39F7BDB05A25B6B70BEAF6BE64BB2CA765DBB65E594087E1A0AA8
+              5B01C05C80B86E49DE9CCA6FBBAE3F06FCFD4B4B541197E80FDC00EE6C045FA9
+              4F4FFB6585018099EFE99AEA4BD7FF5F09FA0DF8BA050409C4665C0000000049
+              454E44AE426082}
+            FileName = 'D:\easySIGV\images\layers-edit-custom.png'
+          end>
+        Position.X = 1076.000000000000000000
+        Position.Y = 87.000000000000000000
+        Size.Width = 25.000000000000000000
+        Size.Height = 25.000000000000000000
+        Size.PlatformDefault = False
+        Visible = False
+      end
+      object imgExcluir: TImage
+        MultiResBitmap.Height = 24
+        MultiResBitmap.Width = 24
+        MultiResBitmap = <
+          item
+            Width = 24
+            Height = 24
+            PNG = {
+              89504E470D0A1A0A0000000D4948445200000018000000180806000000E0773D
+              F80000000473424954080808087C08648800000171494441544889ED90314B5B
+              5118869FF75E538A089694420BA51134E2A0B525964269C45D27E780B79B0E8E
+              0E8290CD21FD033A990E6E7628B8B8C5A44BA7B614044D5450370775B224B9F7
+              EBA2A0D1DEE6A6380879C6F39EF33DE7FDE0BEE386857DE90F4FE28957A54789
+              E1DD93839FFBAD08141626D35E0E310760C61708D684336E68A9525AD96C4610
+              DA20FE205DA4AB7A2ED95B492F254D220625BCC72F8687BA9F8F7C3B3DFC7ED6
+              72834B12E9CCB3186E4E52E65A6056457C2C173F2DFC97E092DEF75329896549
+              A9ABE73EF4EF15F3E54882E4A8678D676614CCF767E5B8AF71C8099E5E04EBE6
+              D6672A85D5A3C6374E94061263EA707E987887537B63C6A2C16FA409FCD876DF
+              A897ED19F31EB62C0010721D314D10FB051C53B741CC3E4B7402F37ECD895FBF
+              FF176E5BD16D98D90E6296405589817229BF7435EF88DAA01149FDC046F96B5E
+              40A1318FBCA2A8B4056DC11D0ACCD86A7648D8DD900641D6B0CABFA7B30D41B6
+              D9CFB4B9C11FF8726E823602E9EA0000000049454E44AE426082}
+            FileName = 'D:\easySIGV\images\delete-empty-custom.png'
+          end>
+        Position.X = 1105.000000000000000000
+        Position.Y = 87.000000000000000000
+        Size.Width = 25.000000000000000000
+        Size.Height = 25.000000000000000000
+        Size.PlatformDefault = False
+        Visible = False
+      end
+      object ImageCelular: TImage
+        MultiResBitmap.Height = 24
+        MultiResBitmap.Width = 24
+        MultiResBitmap = <
+          item
+            Width = 24
+            Height = 24
+            PNG = {
+              89504E470D0A1A0A0000000D4948445200000018000000180806000000E0773D
+              F80000000473424954080808087C0864880000030D494441544889ED55DF6B53
+              67187E9EEF3B8D8978B1B60E4159D2C68083A15361BAB135190C058D730E33C6
+              045D9BE2AF7F6056462F3B7020DEEC078CA61D1641500483537633DA54DB7AB5
+              DE946E90B48DCA98E8A6C82C6D7ABEEFF5A2697B929CB8DE6FCFDD79DFE77DDF
+              E7FD71CE01FEC7BF80F51CE1F78E343A2AF431890F096905B05E80E6C5203E06
+              E42F01A660916569FE5AFEEEA567AB2A108DB76F55D43D22489250AB14EA42E4
+              FA02547731D73BE95B20FAEED1B0721ACE034C79FCE3B0C88A923157D4CCAC0A
+              DC0780B5B6F49A168992781BC04112DB00404404C08051F6CCCCE08F7F2E1768
+              4DB4B729A82CC157BCD505F66461A8FF8797498F263A4E2BA8EF2A8C228FA0D4
+              C1FC60EF988AB6A54F29D183D5C9CB0D0A00C4129D124B74CA92B5E2D9526AC3
+              F8AA88BD1D8BA73B1D2A5C20FC672D42F332F5004025D6EF56086A217A1C0BBB
+              5789FA9964A88AF3C088BEE53578BB5811AB6FC2DA3F406EAC1487594BF3897E
+              5A1CBFD714D93E0AE253828E082C60BB8DB29F1555E19F58E4836F00BCE5A7BE
+              B165477361E8D9D5B51B4BDF3A2AE00A90204911CC5A60DF74AE7F5803C093E2
+              F8745364FB28C9082DD385E1BE81A733876C2CA22E03FCBCEE78C0DD8D91404B
+              F1CEA5AB7F177F1D6C0CEFBC4D224CCB1353C399A1454E1D6C8EA7BF2779AADC
+              6F56845F1B6D2600401BFD0628674926CBFE73F95C5F975F1EDFE5C6E2E92E6F
+              F27CAEEFA37917938ED129C7E8D4BC8BC942AEEF80406E9517716673BCF3A47F
+              9755686DEB4869A5AEAC30F88E0B77468B1E27B00100047868E7F8A60EA11522
+              A38B3A6001BBA790EBFFA56E072DEFB7B728F2A2D7E6C2FD4D1B9D5A4A5E56B5
+              4107E570C99DFD7D450714A1AE6CDA75ACB96E01C7EA9EEA73B56E69F12EAA21
+              426B429513209A826B1ABEA85B00C4DEEA3C011D7CDDB8BC01C0F536665CDE08
+              06644B359F14EFB7AC66C9EB6B95A26B7A2453340B88C1E2382C8E9B05C4A647
+              324501BA6BF864B452B3077E6F2A0088C84F807C25CF1B26E6F59C130CEA2D80
+              FA92C47E3F7E7E28B39CD7F123D48A62126092EB0C4268584DC83256FB43F90F
+              E30580A02ABC92C8EFEE0000000049454E44AE426082}
+            FileName = 'D:\easySIGV\images\phone-classic-custom.png'
+          end>
+        Position.X = 1136.000000000000000000
+        Position.Y = 72.000000000000000000
+        Size.Width = 25.000000000000000000
+        Size.Height = 25.000000000000000000
+        Size.PlatformDefault = False
+        Visible = False
+      end
+      object ImageLider: TImage
+        MultiResBitmap.Height = 24
+        MultiResBitmap.Width = 24
+        MultiResBitmap = <
+          item
+            Width = 24
+            Height = 24
+            PNG = {
+              89504E470D0A1A0A0000000D4948445200000018000000180806000000E0773D
+              F80000000473424954080808087C08648800000077494441544889D5545B0EC0
+              200873AF64F73FB0F3CBC52C515B284BECA7D056414829181B91FB38B853E1AF
+              F8E89C16BF06F1C36B8290CD060CB19BBB5BDD51AC6F3083BBC9C80B6E630C86
+              6BD04ED2480A7415D02B23B384C628CB6FC3F21575EE6A289BF86AFD36C9F22F
+              5835D75F76ED244794291E05CB42250AB7FA0FA00000000049454E44AE426082}
+            FileName = 'D:\easySIGV\images\perfil-de-usuario.png'
+          end>
+        Position.X = 1216.000000000000000000
+        Position.Y = 136.000000000000000000
+        Size.Width = 25.000000000000000000
+        Size.Height = 25.000000000000000000
+        Size.PlatformDefault = False
+        Visible = False
+      end
+    end
+  end
+end

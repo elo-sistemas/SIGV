@@ -183,11 +183,13 @@
         <DelphiCompile Include="$(MainSource)">
             <MainSource>MainSource</MainSource>
         </DelphiCompile>
-        <DCCReference Include="..\admin\voluntarios\model\easy.sigv.model.voluntarios.pas"/>
         <DCCReference Include="..\admin\voluntarios\dao\easy.sigv.dao.voluntarios.pas"/>
         <DCCReference Include="..\admin\voluntarios\interfaces\easy.sigv.interfaces.voluntarios.pas"/>
         <DCCReference Include="..\..\..\..\comun\DAO.Connection.pas"/>
         <DCCReference Include="..\admin\voluntarios\controllers\easy.sigv.controllers.voluntarios.pas"/>
+        <DCCReference Include="..\admin\ministerios\interfaces\easy.sigv.interfaces.ministerios.pas"/>
+        <DCCReference Include="..\admin\ministerios\dao\easy.sigv.dao.ministerios.pas"/>
+        <DCCReference Include="..\admin\ministerios\controllers\easy.sigv.controllers.ministerios.pas"/>
         <BuildConfiguration Include="Base">
             <Key>Base</Key>
         </BuildConfiguration>

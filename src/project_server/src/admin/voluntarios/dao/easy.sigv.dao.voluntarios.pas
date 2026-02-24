@@ -111,6 +111,7 @@ begin
    end;
 
    inherited;
+
 end;
 
 function TDaoVoluntarios.Delete(const AId: Integer): boolean;
@@ -119,7 +120,7 @@ const
             'SET voluntario_excluido =:parExcluido '+
             '  WHERE id_voluntario =:parId        ';
 begin
-   {$REGION 'Excluir'}
+   {$REGION 'Delete'}
    try
       prc_CriarConexao;
       fConn.StartTransaction;

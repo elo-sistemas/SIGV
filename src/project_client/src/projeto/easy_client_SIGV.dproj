@@ -294,8 +294,8 @@
             <DesignClass>TFrame</DesignClass>
         </DCCReference>
         <DCCReference Include="..\..\..\..\comun\uFrameManager.pas"/>
-        <DCCReference Include="..\admin\cadastros\voluntarios\easy.sigv.pesquisa.voluntarios.pas">
-            <Form>easySigvPesquisaVoluntarios</Form>
+        <DCCReference Include="..\admin\cadastros\ministerios\easy.sigv.pesquisa.ministerios.pas">
+            <Form>easySigvPesquisaMinisterios</Form>
             <FormType>fmx</FormType>
             <DesignClass>TFrame</DesignClass>
         </DCCReference>
@@ -354,6 +354,16 @@
         <DCCReference Include="..\..\Utils\Form.View.Mensagem.pas">
             <Form>FormViewMensagem</Form>
             <FormType>fmx</FormType>
+        </DCCReference>
+        <DCCReference Include="..\admin\cadastros\ministerios\services\services.ministerios.pas">
+            <Form>SevicesMinisterios</Form>
+            <FormType>dfm</FormType>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="..\admin\cadastros\voluntarios\easy.sigv.pesquisa.voluntarios.pas">
+            <Form>easySigvPesquisaVoluntarios</Form>
+            <FormType>fmx</FormType>
+            <DesignClass>TFrame</DesignClass>
         </DCCReference>
         <BuildConfiguration Include="Base">
             <Key>Base</Key>

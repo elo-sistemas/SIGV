@@ -17,11 +17,13 @@ uses
   Dataset.Serialize.Config,
   RESTRequest4D,
   Horse.OctetStream,
-  easy.sigv.model.voluntarios in '..\admin\voluntarios\model\easy.sigv.model.voluntarios.pas',
   easy.sigv.dao.voluntarios in '..\admin\voluntarios\dao\easy.sigv.dao.voluntarios.pas',
   easy.sigv.interfaces.voluntarios in '..\admin\voluntarios\interfaces\easy.sigv.interfaces.voluntarios.pas',
   DAO.Connection in '..\..\..\..\comun\DAO.Connection.pas',
-  easy.sigv.controllers.voluntarios in '..\admin\voluntarios\controllers\easy.sigv.controllers.voluntarios.pas';
+  easy.sigv.controllers.voluntarios in '..\admin\voluntarios\controllers\easy.sigv.controllers.voluntarios.pas',
+  easy.sigv.interfaces.ministerios in '..\admin\ministerios\interfaces\easy.sigv.interfaces.ministerios.pas',
+  easy.sigv.dao.ministerios in '..\admin\ministerios\dao\easy.sigv.dao.ministerios.pas',
+  easy.sigv.controllers.ministerios in '..\admin\ministerios\controllers\easy.sigv.controllers.ministerios.pas';
 
 begin
    ReportMemoryLeaksOnShutdown := True;
@@ -57,6 +59,7 @@ begin
    end);
 
    easy.sigv.controllers.voluntarios.Registry;
+   easy.sigv.controllers.ministerios.Registry;
 
    THorse.Listen(8000,
    procedure

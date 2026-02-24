@@ -23914,7 +23914,7 @@ object easySigvCadastros: TeasySigvCadastros
       TabOrder = 0
       object LayoutTopo: TLayout
         Align = Top
-        Size.Width = 113.000000000000000000
+        Size.Width = 249.000000000000000000
         Size.Height = 69.000000000000000000
         Size.PlatformDefault = False
         TabOrder = 0
@@ -28347,9 +28347,9 @@ object easySigvCadastros: TeasySigvCadastros
                 'sy_Project\assets\logo1.png'
             end>
           Align = Scale
-          Position.X = 8.000000000000000000
+          Position.X = 17.628318786621090000
           Position.Y = 13.000000000000000000
-          Size.Width = 50.000011444091800000
+          Size.Width = 110.177017211914100000
           Size.Height = 46.000000000000000000
           Size.PlatformDefault = False
           OnClick = ImageControleClick
@@ -28358,7 +28358,7 @@ object easySigvCadastros: TeasySigvCadastros
       object LayoutVoluntarios: TLayout
         Align = Top
         Position.Y = 69.000000000000000000
-        Size.Width = 113.000000000000000000
+        Size.Width = 249.000000000000000000
         Size.Height = 120.000000000000000000
         Size.PlatformDefault = False
         TabOrder = 2
@@ -28366,7 +28366,7 @@ object easySigvCadastros: TeasySigvCadastros
           Align = Client
           StyledSettings = [Family, Style]
           Margins.Left = 5.000000000000000000
-          Size.Width = 0.000000000000000000
+          Size.Width = 134.000000000000000000
           Size.Height = 120.000000000000000000
           Size.PlatformDefault = False
           TextSettings.Font.Size = 20.000000000000000000
@@ -28867,7 +28867,7 @@ object easySigvCadastros: TeasySigvCadastros
       object LayoutMinisterios: TLayout
         Align = Top
         Position.Y = 189.000000000000000000
-        Size.Width = 113.000000000000000000
+        Size.Width = 249.000000000000000000
         Size.Height = 120.000000000000000000
         Size.PlatformDefault = False
         TabOrder = 3
@@ -28875,7 +28875,7 @@ object easySigvCadastros: TeasySigvCadastros
           Align = Client
           StyledSettings = [Family, Style]
           Margins.Left = 5.000000000000000000
-          Size.Width = 0.000000000000000000
+          Size.Width = 134.000000000000000000
           Size.Height = 120.000000000000000000
           Size.PlatformDefault = False
           TextSettings.Font.Size = 20.000000000000000000
@@ -29345,13 +29345,14 @@ object easySigvCadastros: TeasySigvCadastros
             Size.Width = 80.000000000000000000
             Size.Height = 50.000000000000000000
             Size.PlatformDefault = False
+            OnClick = imgMinisteriosClick
           end
         end
       end
       object LayoutSair: TLayout
         Align = Bottom
         Position.Y = 529.000000000000000000
-        Size.Width = 113.000000000000000000
+        Size.Width = 249.000000000000000000
         Size.Height = 94.000000000000000000
         Size.PlatformDefault = False
         TabOrder = 1
@@ -29393,9 +29394,9 @@ object easySigvCadastros: TeasySigvCadastros
             end>
           Align = Scale
           Cursor = crHandPoint
-          Position.X = 8.000000000000000000
+          Position.X = 17.628318786621090000
           Position.Y = 2.000000000000000000
-          Size.Width = 58.000000000000000000
+          Size.Width = 127.805305480957000000
           Size.Height = 45.000000000000000000
           Size.PlatformDefault = False
           OnClick = imgSairClick

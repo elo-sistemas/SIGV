@@ -21,6 +21,7 @@ type
     ImageDataNascimento: TImage;
     imageEmail: TImage;
     ImageNumeroMembro: TImage;
+    ImageBusca: TImage;
     procedure lblFirstClick(Sender: TObject);
     procedure lblLastClick(Sender: TObject);
     procedure imgPesquisarClick(Sender: TObject);
@@ -303,6 +304,7 @@ begin
          TThread.Synchronize(TThread.Current,
          procedure
          begin
+            ImageBusca.Visible := False;
             if (FServiceVoluntario.mtPesquisa.RecordCount > 0) then
             begin
                FServiceVoluntario.mtPesquisa.First;
@@ -325,7 +327,10 @@ begin
                   FServiceVoluntario.mtPesquisa.Next;
                end;
 
-            end;
+            end
+
+            else
+               ImageBusca.Visible := True;
 
          end);
 

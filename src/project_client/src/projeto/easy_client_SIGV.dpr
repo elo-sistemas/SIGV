@@ -7,7 +7,7 @@ uses
   easy.sigv.cadastros in '..\admin\cadastros\easy.sigv.cadastros.pas' {easySigvCadastros},
   easy.sigv.frame.padrao in '..\template\easy.sigv.frame.padrao.pas' {FramePadrao: TFrame},
   uFrameManager in '..\..\..\..\comun\uFrameManager.pas',
-  easy.sigv.pesquisa.voluntarios in '..\admin\cadastros\voluntarios\easy.sigv.pesquisa.voluntarios.pas' {easySigvPesquisaVoluntarios: TFrame},
+  easy.sigv.pesquisa.ministerios in '..\admin\cadastros\ministerios\easy.sigv.pesquisa.ministerios.pas' {easySigvPesquisaMinisterios: TFrame},
   uSessionBase in '..\..\Utils\uSessionBase.pas',
   Providers.Frames.Base in '..\template\Providers.Frames.Base.pas' {FrameBase: TFrame},
   Providers.Frames.Base.View in '..\template\Providers.Frames.Base.View.pas' {FrameBaseView: TFrame},
@@ -28,13 +28,14 @@ uses
   cep.model.factory in '..\..\model\cep.model.factory.pas',
   cep.model.interfaces in '..\..\model\cep.model.interfaces.pas',
   uFormat in '..\..\..\..\comun\uFormat.pas',
-  Form.View.Mensagem in '..\..\Utils\Form.View.Mensagem.pas' {FormViewMensagem};
+  Form.View.Mensagem in '..\..\Utils\Form.View.Mensagem.pas' {FormViewMensagem},
+  services.ministerios in '..\admin\cadastros\ministerios\services\services.ministerios.pas' {SevicesMinisterios: TDataModule},
+  easy.sigv.pesquisa.voluntarios in '..\admin\cadastros\voluntarios\easy.sigv.pesquisa.voluntarios.pas' {easySigvPesquisaVoluntarios: TFrame};
 
 {$R *.res}
 
 begin
   Application.Initialize;
   Application.CreateForm(TeasySigvMenuPrincipal, easySigvMenuPrincipal);
-  Application.CreateForm(TFormViewMensagem, FormViewMensagem);
   Application.Run;
 end.

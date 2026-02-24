@@ -1,0 +1,69 @@
+unit services.ministerios;
+
+interface
+
+uses
+  System.SysUtils, System.Classes, Services.Base.Cadastro, FireDAC.Stan.Intf,
+  FireDAC.Stan.Option, FireDAC.Stan.Param, FireDAC.Stan.Error, FireDAC.DatS,
+  FireDAC.Phys.Intf, FireDAC.DApt.Intf, Data.DB, FireDAC.Comp.DataSet,
+  FireDAC.Comp.Client;
+
+type
+  TSevicesMinisterios = class(TSevicesBaseCadastro)
+    mtPesquisaid_ministerio: TStringField;
+    mtPesquisaid_voluntario: TStringField;
+    mtPesquisaministerio_nome: TStringField;
+    mtPesquisaministerio_qtde_ideal: TStringField;
+    mtPesquisaministerio_status: TStringField;
+    mtPesquisaministerio_excluido: TStringField;
+    mtCadastroid_ministerio: TStringField;
+    mtCadastroid_voluntario: TStringField;
+    mtCadastroministerio_nome: TStringField;
+    mtCadastroministerio_qtde_ideal: TStringField;
+    mtCadastroministerio_status: TStringField;
+    mtCadastroministerio_excluido: TStringField;
+  private
+    { Private declarations }
+  public
+    { Public declarations }
+     procedure prc_ListarRegistro; virtual;
+     procedure prc_Gravar(AControle: Integer); virtual;
+     procedure prc_Excluir(AId: integer); virtual;
+
+  end;
+
+var
+  SevicesMinisterios: TSevicesMinisterios;
+
+implementation
+
+
+uses
+  RESTRequest4D,
+  DataSet.Serialize,
+  System.JSON,
+  DAO.Connection,
+  Providers.Session;
+
+{%CLASSGROUP 'FMX.Controls.TControl'}
+
+{$R *.dfm}
+
+{ TSevicesMinisterios }
+
+procedure TSevicesMinisterios.prc_Excluir(AId: integer);
+begin
+
+end;
+
+procedure TSevicesMinisterios.prc_Gravar(AControle: Integer);
+begin
+
+end;
+
+procedure TSevicesMinisterios.prc_ListarRegistro;
+begin
+
+end;
+
+end.
